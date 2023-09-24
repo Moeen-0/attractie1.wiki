@@ -1,1 +1,1 @@
-Welcome to the attractie1 Slagharen!
+Welcome to the attractie1 Wiki!
